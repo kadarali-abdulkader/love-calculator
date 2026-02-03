@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Years of Love - Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Intro Section -->
+        <section id="intro" class="screen active">
+            <h1>10 Years of Love</h1>
+            <p class="subtitle">A Journey of Two Souls</p>
+            <div class="heart-decoration"></div>
+            <p class="instruction">Answer 10 questions to see your Love Score!</p>
+            <button id="start-btn" class="btn">Start Journey</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="screen hidden">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <div class="question-container">
+                <h2 id="question-text">Question goes here</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="screen hidden">
+            <h2>Your Love Score</h2>
+            <div class="score-circle">
+                <span id="score-value">0</span>%
+            </div>
+            <p id="result-message">Perfect Match!</p>
+            
+            <div class="hug-container">
+                <!-- Fallback to CSS animation if image is missing/not generated yet -->
+                <div id="hug-visual" class="hug-visual">
+                    <div class="couple-emoji">👩‍❤️‍💋‍👨</div>
+                    <div class="hearts-animation">
+                        <span>❤️</span><span>💖</span><span>💕</span>
+                    </div>
+                </div>
+                <!-- <img src="assets/hug_animation.png" alt="Hugging Couple" class="hug-image"> -->
+            </div>
+
+            <button onclick="location.reload()" class="btn secondary">Replay Love</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
